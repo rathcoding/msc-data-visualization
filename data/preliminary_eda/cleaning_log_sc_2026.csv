@@ -1,0 +1,10 @@
+table,step,rows_before,rows_after
+consulta_cand,"keep allowed columns, office and round",700,231
+despesas_contratadas_candidatos,"keep allowed columns, office and round",57031,27765
+expenses,drop R$ 0 placeholder rows,27765,27748
+votacao_candidato_munzona,"keep allowed columns, office and round",202545,70560
+votes,add zones up to municipality,70560,66080
+votes,drop candidate-municipality pairs with 0 votes,66080,30856
+perfil_eleitorado,"keep allowed columns, office and round",473341,13780
+electorate,"one row per municipality, trait and category",13780,3567
+candidates,analysis set: valid votes only,231,218
