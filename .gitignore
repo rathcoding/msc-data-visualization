@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Everything in data/raw/ stays local: the TSE files are large and hold personal
+# data (CPF, birth date, e-mail...). Get them again from the TSE Open Data Portal
+data/raw/
